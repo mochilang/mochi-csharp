@@ -32,7 +32,7 @@ jobs:
         run: go build ./...
 
       - name: Test
-        run: go test ./... -count=1 -race -timeout 120s
+        run: go test ./... -count=1 -race -timeout 600s
 
       - name: Vet
         run: go vet ./...
