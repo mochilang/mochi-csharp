@@ -1,0 +1,11 @@
+/Users/apple/github/mochilang/mochi-csharp/transpiler3/dotnet/runtime/Mochi.Runtime/bin/Release/net10.0/Mochi.Runtime.deps.json
+/Users/apple/github/mochilang/mochi-csharp/transpiler3/dotnet/runtime/Mochi.Runtime/bin/Release/net10.0/Mochi.Runtime.dll
+/Users/apple/github/mochilang/mochi-csharp/transpiler3/dotnet/runtime/Mochi.Runtime/bin/Release/net10.0/Mochi.Runtime.pdb
+/Users/apple/github/mochilang/mochi-csharp/transpiler3/dotnet/runtime/Mochi.Runtime/obj/Release/net10.0/Mochi.Runtime.GeneratedMSBuildEditorConfig.editorconfig
+/Users/apple/github/mochilang/mochi-csharp/transpiler3/dotnet/runtime/Mochi.Runtime/obj/Release/net10.0/Mochi.Runtime.AssemblyInfoInputs.cache
+/Users/apple/github/mochilang/mochi-csharp/transpiler3/dotnet/runtime/Mochi.Runtime/obj/Release/net10.0/Mochi.Runtime.AssemblyInfo.cs
+/Users/apple/github/mochilang/mochi-csharp/transpiler3/dotnet/runtime/Mochi.Runtime/obj/Release/net10.0/Mochi.Runtime.csproj.CoreCompileInputs.cache
+/Users/apple/github/mochilang/mochi-csharp/transpiler3/dotnet/runtime/Mochi.Runtime/obj/Release/net10.0/Mochi.Runtime.dll
+/Users/apple/github/mochilang/mochi-csharp/transpiler3/dotnet/runtime/Mochi.Runtime/obj/Release/net10.0/refint/Mochi.Runtime.dll
+/Users/apple/github/mochilang/mochi-csharp/transpiler3/dotnet/runtime/Mochi.Runtime/obj/Release/net10.0/Mochi.Runtime.pdb
+/Users/apple/github/mochilang/mochi-csharp/transpiler3/dotnet/runtime/Mochi.Runtime/obj/Release/net10.0/ref/Mochi.Runtime.dll
